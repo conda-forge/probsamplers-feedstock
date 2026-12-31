@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: probsamplers
-  version: "0.1.2"
+  version: "0.1.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/HaoZeke/probsamplers/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 317586ab9080645a2a2a7d250fc3c66c9c8ca59ca6db373aa9ad5c0433717dd6
+  sha256: c03483228e02d3880282f37479826571477bbecd295caeb038ff6400ea822a09
 
 build:
   noarch: python
